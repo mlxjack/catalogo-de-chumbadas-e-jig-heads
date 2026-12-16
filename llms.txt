@@ -1,0 +1,159 @@
+# Chumbada Oficial — Catálogo de Chumbadas & Jig Heads
+
+> Chumbadas em diversos formatos, pesos e cores, e jig heads. Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **sem preços**, para consulta de produtos. Os preços de atacado aparecem na loja B2B para lojistas aprovados.
+
+Todos os catálogos da Chumbada: https://catalogos.chumbada.com.br/ (resumo para IA: https://catalogos.chumbada.com.br/llms.txt)
+
+## Produtos (125)
+
+O catálogo é uma aplicação em JavaScript; os links abaixo abrem cada produto direto. Cores, SKUs e variações de cada produto estão em https://catalogos.chumbada.com.br/search-index.json (campo `k`).
+
+- [Anzol Jig Head 60° Esférica Anzóis Maiores (3/0 - 5/0)](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-esferica-60-natural-anzois-maiores)
+- [Anzol Jig Head 60° Facetada Anzóis Maiores (3/0 - 5/0)](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-facetada-60-natural-anzois-maiores)
+- [Anzol Jig Head 90° Esférica Anzóis Maiores (1/0 - 6/0)](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-esferica-natural-anzois-maiores)
+- [Anzol Jig Head 90° Esférica Anzóis Menores (6# - 1#)](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-esferica-natural-anzois-menores)
+- [Anzol Jig Head 90° Facetada Anzóis Maiores (1/0 - 6/0)](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-facetada-natural-anzois-maiores)
+- [Anzol Jig Head 90° Facetada Anzóis Menores (6# - 1#)](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-facetada-natural-anzois-menores)
+- [Anzol Jig Head Offset 60º com Mola Sapatinho](https://chumbadas.chumbada.com.br/#/produto/jig-head-offset-60º-com-mola-sapatinho-natural)
+- [Anzol Jig Head Offset Articulada Café EWG](https://chumbadas.chumbada.com.br/#/produto/jig-head-offset-articulado-cafe-ewg-natural)
+- [Anzol Jig Head Offset Articulada Football](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-offset-articulada-football-natural)
+- [Anzol Jig Head Offset Articulado Bullet EWG](https://chumbadas.chumbada.com.br/#/produto/jig-head-offset-articulado-bullet-ewg-natural)
+- [Anzol Jig Head Offset Articulado Esférico EWG](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-offset-articulado-esferico-ewg-natural)
+- [Anzol Jig Head Offset Bananinha](https://chumbadas.chumbada.com.br/#/produto/chumbada-jig-head-offset-bananinha-natural)
+- [Anzol Jig Head Offset Esférico EWG Maior](https://chumbadas.chumbada.com.br/#/produto/jig-head-offset-esferico-ewg-natural-maior)
+- [Anzol Jig Head Offset Esférico EWG Menor](https://chumbadas.chumbada.com.br/#/produto/jig-head-offset-esferico-ewg-natural-menor)
+- [Anzol Jig Head Offset EWG Lastreado](https://chumbadas.chumbada.com.br/#/produto/anzol-offset-ewg-lastreado)
+- [Chumbada Aero](https://chumbadas.chumbada.com.br/#/produto/chumbada-aero-natural)
+- [Chumbada Aquazoom](https://chumbadas.chumbada.com.br/#/produto/chumbada-aquazoom-natural)
+- [Chumbada Bank](https://chumbadas.chumbada.com.br/#/produto/chumbada-bank-natural)
+- [Chumbada Barata](https://chumbadas.chumbada.com.br/#/produto/chumbada-barata-natural)
+- [Chumbada Beach Bomber](https://chumbadas.chumbada.com.br/#/produto/chumbada-beach-bomber-natural)
+- [Chumbada Belga](https://chumbadas.chumbada.com.br/#/produto/chumbada-belga-natural)
+- [Chumbada Belga Speedy](https://chumbadas.chumbada.com.br/#/produto/chumbada-belga-speedy-natural)
+- [Chumbada Beluga](https://chumbadas.chumbada.com.br/#/produto/chumbada-beluga-natural)
+- [Chumbada Bico de Pato](https://chumbadas.chumbada.com.br/#/produto/chumbada-bico-de-pato-natural)
+- [Chumbada Bico de Pato Redondo](https://chumbadas.chumbada.com.br/#/produto/chumbada-bico-de-pato-redondo)
+- [Chumbada Bola](https://chumbadas.chumbada.com.br/#/produto/chumbada-bola-natural)
+- [Chumbada Bola Furada](https://chumbadas.chumbada.com.br/#/produto/chumbada-bola-furada-natural)
+- [Chumbada Bola Guiada](https://chumbadas.chumbada.com.br/#/produto/chumbada-bola-guiada-natural)
+- [Chumbada Brinco](https://chumbadas.chumbada.com.br/#/produto/chumbada-brinco-natural)
+- [Chumbada Bullet](https://chumbadas.chumbada.com.br/#/produto/chumbada-bullet-natural)
+- [Chumbada Caixão](https://chumbadas.chumbada.com.br/#/produto/chumbada-caixao-natural)
+- [Chumbada Capela](https://chumbadas.chumbada.com.br/#/produto/chumbada-capela-natural)
+- [Chumbada Capela Côncava](https://chumbadas.chumbada.com.br/#/produto/chumbada-capela-concava-natural)
+- [Chumbada Capela Invertida](https://chumbadas.chumbada.com.br/#/produto/chumbada-capela-invertida)
+- [Chumbada Carambola Com Cauda](https://chumbadas.chumbada.com.br/#/produto/chumbada-carambola-com-cauda-natural)
+- [Chumbada Carambola Com Cauda Furada](https://chumbadas.chumbada.com.br/#/produto/chumbada-carambola-com-cauda-furada-natural)
+- [Chumbada Carambola Furada](https://chumbadas.chumbada.com.br/#/produto/chumbada-carambola-furada-natural)
+- [Chumbada Carambola Sem Cauda](https://chumbadas.chumbada.com.br/#/produto/chumbada-carambola-sem-cauda-natural)
+- [Chumbada Carambolão](https://chumbadas.chumbada.com.br/#/produto/chumbada-carambolao-natural)
+- [Chumbada Coifa](https://chumbadas.chumbada.com.br/#/produto/chumbada-coifa-natural)
+- [Chumbada Colher](https://chumbadas.chumbada.com.br/#/produto/chumbada-colher-natural)
+- [Chumbada Cone](https://chumbadas.chumbada.com.br/#/produto/chumbada-cone-natural)
+- [Chumbada Cone Bomba](https://chumbadas.chumbada.com.br/#/produto/chumbada-cone-bomba-natural)
+- [Chumbada Coxinha Sextavada](https://chumbadas.chumbada.com.br/#/produto/chumbada-coxinha-sextavada-natural)
+- [Chumbada de Corricar](https://chumbadas.chumbada.com.br/#/produto/chumbada-de-corricar)
+- [Chumbada de Corricar Furada](https://chumbadas.chumbada.com.br/#/produto/chumbada-de-corricar-furada)
+- [Chumbada Down Shot](https://chumbadas.chumbada.com.br/#/produto/chumbada-down-shot-natural)
+- [Chumbada Downrigger](https://chumbadas.chumbada.com.br/#/produto/chumbada-downrigger-natural)
+- [Chumbada Drop Shot](https://chumbadas.chumbada.com.br/#/produto/chumbada-drop-shot)
+- [Chumbada Estrela](https://chumbadas.chumbada.com.br/#/produto/chumbada-estrela-natural)
+- [Chumbada Foguete](https://chumbadas.chumbada.com.br/#/produto/chumbada-foguete)
+- [Chumbada Garatéia](https://chumbadas.chumbada.com.br/#/produto/chumbada-garateia)
+- [Chumbada Garrafinha](https://chumbadas.chumbada.com.br/#/produto/chumbada-garrafinha-natural)
+- [Chumbada Golfe](https://chumbadas.chumbada.com.br/#/produto/chumbada-golfe)
+- [Chumbada Gota com Cauda](https://chumbadas.chumbada.com.br/#/produto/chumbada-gota-com-cauda-natural)
+- [Chumbada Gota Cônica](https://chumbadas.chumbada.com.br/#/produto/chumbada-gota-conica-natural)
+- [Chumbada Gota Lançamento Limitado](https://chumbadas.chumbada.com.br/#/produto/chumbada-gota-lancamento-limitado-natural)
+- [Chumbada Gota Lançamento Limitado de Competição](https://chumbadas.chumbada.com.br/#/produto/chumbada-gota-lancamento-limitado-de-competicao)
+- [Chumbada Gota Sem Cauda](https://chumbadas.chumbada.com.br/#/produto/chumbada-gota-sem-cauda-natural)
+- [Chumbada Jet Pack](https://chumbadas.chumbada.com.br/#/produto/chumbada-jet-pack-natural)
+- [Chumbada Lança Côncava](https://chumbadas.chumbada.com.br/#/produto/chumbada-lanca-concava-natural)
+- [Chumbada Mega Bat](https://chumbadas.chumbada.com.br/#/produto/chumbada-mega-bat-natural)
+- [Chumbada Missil Dredge Fishing](https://chumbadas.chumbada.com.br/#/produto/chumbada-missil-dread-fishing-natural)
+- [Chumbada Moby Dick](https://chumbadas.chumbada.com.br/#/produto/chumbada-moby-dick-natural)
+- [Chumbada Moeda](https://chumbadas.chumbada.com.br/#/produto/chumbada-moeda-natural)
+- [Chumbada Moskit](https://chumbadas.chumbada.com.br/#/produto/chumbada-moskit-natural)
+- [Chumbada Oliva](https://chumbadas.chumbada.com.br/#/produto/chumbada-oliva-natural)
+- [Chumbada Pargueira Missil](https://chumbadas.chumbada.com.br/#/produto/chumbada-pargueira-missil-natural)
+- [Chumbada Pargueira Speedy](https://chumbadas.chumbada.com.br/#/produto/chumbada-pargueira-speedy-natural)
+- [Chumbada Peixe](https://chumbadas.chumbada.com.br/#/produto/chumbada-peixe-natural)
+- [Chumbada Pertinax](https://chumbadas.chumbada.com.br/#/produto/chumbada-pertinax-natural)
+- [Chumbada Pingo de Seção Quadrada](https://chumbadas.chumbada.com.br/#/produto/chumbada-pingo-de-secao-quadrada-natural)
+- [Chumbada Piramide Chata Com Olhal Duplo](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-chata-com-olhal-duplo-natural)
+- [Chumbada Piramide Diamante](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-diamante)
+- [Chumbada Piramide X](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-x)
+- [Chumbada Pirulito com Olhal de Chumbo](https://chumbadas.chumbada.com.br/#/produto/chumbada-pirulito-com-olhal-de-chumbo-natural)
+- [Chumbada Pirâmide](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-natural)
+- [Chumbada Pirâmide com Olhal de Chumbo](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-com-olhal-de-chumbo-natural)
+- [Chumbada Pirâmide Côncava](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-concava-natural)
+- [Chumbada Pirâmide Dupla](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-dupla)
+- [Chumbada Pirâmide Furada](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-furada-natural)
+- [Chumbada Pirâmide Rebaixada](https://chumbadas.chumbada.com.br/#/produto/chumbada-piramide-rebaixada-natural)
+- [Chumbada Pião](https://chumbadas.chumbada.com.br/#/produto/chumbada-piao-natural)
+- [Chumbada Poita](https://chumbadas.chumbada.com.br/#/produto/chumbada-poita-natural)
+- [Chumbada Portuguesa](https://chumbadas.chumbada.com.br/#/produto/chumbada-portuguesa-natural)
+- [Chumbada Prego Maciço](https://chumbadas.chumbada.com.br/#/produto/chumbada-prego-macico)
+- [Chumbada Prego Vazado](https://chumbadas.chumbada.com.br/#/produto/chumbada-prego-vazado-natural)
+- [Chumbada Pyramidon](https://chumbadas.chumbada.com.br/#/produto/chumbada-pyramidon-natural)
+- [Chumbada Sabonete](https://chumbadas.chumbada.com.br/#/produto/chumbada-sabonete-natural)
+- [Chumbada Sino](https://chumbadas.chumbada.com.br/#/produto/chumbada-sino-natural)
+- [Chumbada Star Light Sinker](https://chumbadas.chumbada.com.br/#/produto/chumbada-star-light-sinker-natural)
+- [Chumbada Tacape](https://chumbadas.chumbada.com.br/#/produto/chumbada-tacape-natural)
+- [Chumbada Top Shock](https://chumbadas.chumbada.com.br/#/produto/chumbada-top-shock-natural)
+- [Chumbada Torpedao](https://chumbadas.chumbada.com.br/#/produto/chumbada-torpedao-natural)
+- [Chumbada Torpedo](https://chumbadas.chumbada.com.br/#/produto/chumbada-torpedo-natural)
+- [Chumbada Torpedo com Asa](https://chumbadas.chumbada.com.br/#/produto/chumbada-torpedo-com-asa-natural)
+- [Chumbada Torpedo Guiado](https://chumbadas.chumbada.com.br/#/produto/chumbada-torpedo-guiado-natural)
+- [Chumbada Torpedo Long Casting](https://chumbadas.chumbada.com.br/#/produto/chumbada-torpedo-long-casting-natural)
+- [Chumbada Triângulo](https://chumbadas.chumbada.com.br/#/produto/chumbada-triangulo-natural)
+- [Chumbada Triângulo Capela](https://chumbadas.chumbada.com.br/#/produto/chumbada-triangulo-capela-natural)
+- [Chumbada Tronco de Cone](https://chumbadas.chumbada.com.br/#/produto/chumbada-tronco-de-cone-natural)
+- [Chumbada Âncora](https://chumbadas.chumbada.com.br/#/produto/chumbada-ancora-natural)
+- [Jig de Olho](https://chumbadas.chumbada.com.br/#/produto/jig-de-olho)
+- [Jig Head AJI](https://chumbadas.chumbada.com.br/#/produto/jighead-aji)
+- [Kit Ancoragem / Mar Agitado 1 (110g)](https://chumbadas.chumbada.com.br/#/produto/kit-ancoragem-mar-agitado-1-110g)
+- [Kit Ancoragem / Mar Agitado 2 (130g)](https://chumbadas.chumbada.com.br/#/produto/kit-ancoragem-mar-agitado-2-130g)
+- [Kit Ancoragem / Mar Agitado 3 (150g)](https://chumbadas.chumbada.com.br/#/produto/kit-ancoragem-mar-agitado-3-150g)
+- [Kit Chumbada Down Shot](https://chumbadas.chumbada.com.br/#/produto/kit-chumbada-down-shot)
+- [Kit Chumbada Encartelada Bola Furada](https://chumbadas.chumbada.com.br/#/produto/kit-chumbada-encartelada-bola-furada)
+- [Kit Chumbada Encartelada Oliva Furada](https://chumbadas.chumbada.com.br/#/produto/kit-chumbada-encartelada-oliva-furada)
+- [Kit Costão 1 (80g)](https://chumbadas.chumbada.com.br/#/produto/kit-costao-1-80g)
+- [Kit Costão 2 (100g)](https://chumbadas.chumbada.com.br/#/produto/kit-costao-2-100g)
+- [Kit Costão 3 (120g)](https://chumbadas.chumbada.com.br/#/produto/kit-costao-3-120g)
+- [Kit Mar Moderado 1 (110g)](https://chumbadas.chumbada.com.br/#/produto/kit-mar-moderado-1-110g)
+- [Kit Mar Moderado 2 (130g)](https://chumbadas.chumbada.com.br/#/produto/kit-mar-moderado-2-130g)
+- [Kit Mar Moderado 3 (150g)](https://chumbadas.chumbada.com.br/#/produto/kit-mar-moderado-3-150g)
+- [Kit Mini Chumbadas](https://chumbadas.chumbada.com.br/#/produto/kit-mini-chumbadas)
+- [Kit Pesca de Beira 2 (40g)](https://chumbadas.chumbada.com.br/#/produto/kit-pesca-de-beira-2-40g)
+- [Kit Pesca de Beira 3 (30g)](https://chumbadas.chumbada.com.br/#/produto/kit-pesca-de-beira-3-30g)
+- [Kit Pesca de Beira 4 (50g)](https://chumbadas.chumbada.com.br/#/produto/kit-pesca-de-beira-4-50g)
+- [Kit Praia a Distância 1 (100g)](https://chumbadas.chumbada.com.br/#/produto/kit-praia-distancia-1-100g)
+- [Kit Praia a Distância 2 (125g)](https://chumbadas.chumbada.com.br/#/produto/kit-praia-distancia-2-125g)
+- [Kit Praia a Distância 3 (135g)](https://chumbadas.chumbada.com.br/#/produto/kit-praia-distancia-3-135g)
+- [Lastro para Mergulho 1 Kg](https://chumbadas.chumbada.com.br/#/produto/lastro-para-mergulho-1-kg)
+- [Mini Chumbada Bananinha](https://chumbadas.chumbada.com.br/#/produto/mini-chumbada-bananinha-kit-com-14-unidades)
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
